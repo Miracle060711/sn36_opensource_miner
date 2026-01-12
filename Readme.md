@@ -1,0 +1,1 @@
+SN36_opensource_miner
